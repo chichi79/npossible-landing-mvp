@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>하루수리 — 구현 노트</title>
+  <style>
+    body { margin: 0; background: #fff; color: #18181b; font-family: Pretendard, Inter, "Segoe UI", sans-serif; line-height: 1.6; }
+    main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { margin: 8px 0 0; font-size: 28px; letter-spacing: -0.03em; }
+    p, li { font-size: 16px; }
+    a { color: #18181b; }
+    .meta { margin: 0; color: #71717a; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; }
+    th, td { text-align: left; border-bottom: 1px solid #e4e4e7; padding: 8px 6px; font-size: 15px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta">네이트 검색 다음 화면으로 가정한 랜딩</p>
+    <h1>구현 노트</h1>
+    <p>1인 수리 서비스 「하루수리」입니다. 검색으로 이름을 찾고 들어온 사람이 첫 화면에서 방문 전에 견적을 남깁니다. 고친 화면은 <a href="./">index.html</a>, 고치기 전은 <a href="before.html">before.html</a> 입니다.</p>
+    <table>
+      <thead><tr><th>화면</th><th>성능</th><th>접근성</th></tr></thead>
+      <tbody>
+        <tr><td>고치기 전</td><td>65</td><td>40</td></tr>
+        <tr><td>고친 뒤</td><td>100</td><td>100</td></tr>
+      </tbody>
+    </table>
+    <p>점수는 이 PC의 Chrome 헤드리스에서 Lighthouse 12.8.2로 재었습니다. 대상은 로컬 주소의 두 파일이고, 항목은 성능과 접근성입니다. GitHub Pages에서 다시 재지는 않았습니다.</p>
+    <ul>
+      <li>고친 화면은 제목과 견적 버튼이 첫 화면에 있습니다. 위쪽, 히어로, 폼 앞에 문의가 세 번 나옵니다.</li>
+      <li>375px 너비에서 가로 스크롤은 없었습니다.</li>
+      <li>이름·연락처·맡길 곳이 빠지면 그 칸을 짚습니다. 메일은 보내지 않고 서버에 저장하지 않습니다.</li>
+      <li>Tailwind CDN은 넣지 않았습니다. 여백, 8px 라운드, 얇은 테두리는 shadcn 톤의 CSS입니다. 글꼴은 Pretendard가 있으면 그것을 쓰고, 없으면 시스템 글꼴입니다.</li>
+      <li>만드는 데 약 50분(추정)이 걸렸습니다. 운영 비용은 발송 0건입니다.</li>
+    </ul>
+  </main>
+</body>
+</html>
